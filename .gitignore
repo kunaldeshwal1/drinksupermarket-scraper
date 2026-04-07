@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Output files
+/output
+output/
+
+# Debug files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.local
